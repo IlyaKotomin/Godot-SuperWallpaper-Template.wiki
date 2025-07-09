@@ -10,6 +10,8 @@ Data classes that carry information about what happened:
 - Contain relevant data (workspace ID, window info, etc.)
 - Examples: `WorkspaceV2Event`, `HyprlockStateEvent`
 
+All Hyprland IPC events can be found [HERE](https://wiki.hypr.land/IPC/)
+
 ### Event Subscribers
 Your wallpaper objects that react to events:
 - Subscribe to specific event types in `_Ready()`
